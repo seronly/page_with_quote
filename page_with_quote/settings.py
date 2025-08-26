@@ -34,6 +34,8 @@ ALLOWED_HOSTS = list(filter(None, map(str.strip, os.getenv("DJANGO_ALLOWED_HOSTS
 # Application definition
 
 INSTALLED_APPS = [
+    'quotes.apps.QuotesConfig',
+
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',

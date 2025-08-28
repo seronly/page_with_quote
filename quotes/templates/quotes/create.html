@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}Добавить цитату{% endblock title %}
+{% block content %}
+    <h2 class="new-quote-header">Добавить цитату</h2>
+    <form method="post" action="{% url 'quotes:create' %}">
+        {% csrf_token %}
+        <div style="margin-bottom:1rem">
+            <label for="id_text" class="small">Текст цитаты</label>
+            <br>
+            <textarea id="id_text"
+                      name="text"
+                      rows="6"
+                      style="width:100%;
+                             padding:.6rem;
+                             border-radius:8px;
+                             border:1px solid #e6e6e9">{{ form.text.value|default_if_none:'' }}</textarea>
+        </div>
+        <div style="margin-bottom:1rem">
+            <label for="id_author" class="small">Автор / источник</label>
+            <br>
+            <input id="id_author"
+                   name="author"
+                   type="text"
+                   style="width:100%;
+                          padding:.6rem;
+                          border-radius:8px;
+                          border:1px solid #e6e6e9"
+                   value="{{ form.author.value|default_if_none:'' }}">
+        </div>
+        <div style="display:flex;gap:.5rem;align-items:center">
+            <button class="btn" type="submit">Сохранить</button>
+            <a class="link" href="{% url 'quotes:index' %}">Отмена</a>
+        </div>
+    </form>
+{% endblock content %}

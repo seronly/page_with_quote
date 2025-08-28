@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.quote {
+    background: #f5f5f5;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.quote-text {
+    font-size: 1.2em;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.quote-author {
+    text-align: right;
+    color: #666;
+}
+
+.actions {
+    margin-top: 15px;
+}
+
+.btn {
+    padding: 8px 16px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.like {
+    background: #28a745;
+    color: white;
+}
+
+.dislike {
+    background: #dc3545;
+    color: white;
+}
+
+
+.new-quote {
+    background: #007bff;
+    color: white;
+}
+
+.new-quote-header {
+    margin-top: 0;
+    margin-bottom: 1rem
+}
+
+.quote-create {
+    margin-left: auto
+}
